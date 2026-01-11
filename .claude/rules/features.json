@@ -1,0 +1,129 @@
+{
+"project": "Personal Improvement Tracker",
+"description": "Local-first personal improvement system with daily logging, contracts, streaks, visualizations, and historical tracking on a browser dashboard.",
+"features": [
+{
+"id": "F001",
+"category": "Project Setup",
+"description": "Initialize Python project with folder structure and virtual environment",
+"verification": [
+"Verify virtual environment is created",
+"Check project folder contains contracts/, logs/, reports/",
+"Verify README.md exists with project description"
+],
+"passes": false
+},
+{
+"id": "F002",
+"category": "Database",
+"description": "Set up SQLite database with tables for contracts and logs",
+"verification": [
+"Database file exists",
+"Tables contracts and logs exist",
+"Can insert and retrieve sample data"
+],
+"passes": false
+},
+{
+"id": "F003",
+"category": "Contracts",
+"description": "Define YAML contract schema and versioning",
+"verification": [
+"YAML schema valid",
+"Contracts versioned correctly",
+"Contract file can be read and parsed"
+],
+"passes": false
+},
+{
+"id": "F004",
+"category": "Logging",
+"description": "Implement daily logging flow with inline toggles",
+"verification": [
+"User can submit logs for today",
+"Logs saved to SQLite database",
+"Editing past logs requires reason entry"
+],
+"passes": false
+},
+{
+"id": "F005",
+"category": "Rules Engine",
+"description": "Evaluate compliance with contracts using simple condition logic",
+"verification": [
+"Rules correctly evaluate sample log data",
+"Failure and success indicators applied",
+"Evaluation results stored in database"
+],
+"passes": false
+},
+{
+"id": "F006",
+"category": "Reports & Visualization",
+"description": "Generate HTML dashboard with streaks, charts, and historical data",
+"verification": [
+"Dashboard displays calendar heatmap",
+"Streaks and trends visible",
+"Graphs generated automatically and reflect database"
+],
+"passes": false
+},
+{
+"id": "F007",
+"category": "Frontend",
+"description": "Render dashboard in browser with persistent header and stats panel",
+"verification": [
+"Header and stats panel visible on all pages",
+"Multi-page sections navigable",
+"Color-coding for failures and successes correct"
+],
+"passes": false
+},
+{
+"id": "F008",
+"category": "Version Control",
+"description": "Track code and database in Git",
+"verification": [
+"Git repo initialized",
+"Commits include code and SQLite database",
+"Contract YAML files tracked"
+],
+"passes": false
+},
+{
+"id": "F009",
+"category": "Accessibility",
+"description": "Ensure colorblind-safe palette and readability",
+"verification": [
+"Dashboard colors pass colorblind-safe test",
+"Fonts and contrast meet readability standards",
+"Failure/success indicators distinguishable"
+],
+"passes": false
+}
+],
+"summary": {
+"total": 9,
+"passing": 0,
+"failing": 9,
+"categories": [
+"Project Setup",
+"Database",
+"Contracts",
+"Logging",
+"Rules Engine",
+"Reports & Visualization",
+"Frontend",
+"Version Control",
+"Accessibility"
+]
+},
+"notes": [
+"Each feature must have explicit verification steps",
+"Features should be granular and completable in one session",
+"Never mark a feature as passing without running verification steps",
+"Git commit after each completed feature",
+"Update progress tracking file after each session"
+]
+}
+
